@@ -1,0 +1,42 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Deep-learning datasets, runs, and model artifacts
+data/
+datasets/
+runs/
+wandb/
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.h5
+
+# Build and package outputs
+build/
+dist/
+*.egg-info/
